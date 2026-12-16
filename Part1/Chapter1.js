@@ -48,5 +48,14 @@ console.log(a ? 1 : 2);
 // JS lets you do stupid bullshit with incorrect operators by coercing the types of affected values. Ex:
 console.log(8 * null);
 
-//TODO: read "short circuiting of logical operators" section
+// || and && have their own way of handling values of different types
+// || returns the value to its left when truthy, returns the value on its right otherwise
 
+console.log(null || "user");
+// Null is not truthy, prints user
+
+console.log("Agnes" || "user"); // Both truthy, defaults to left
+
+// ?? operator returns value on right if the left is null or undefined
+console.log(0 ?? 100); // Prints 0
+console.log(null ?? 100);
