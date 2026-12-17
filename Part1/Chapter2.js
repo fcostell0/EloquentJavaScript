@@ -63,4 +63,58 @@ for(let i = 0; i < 7; i++ ){
 	triangle_string += "#";
 	console.log(triangle_string);
 }
-// TODO: other exercises
+
+// FizzBuzz
+for(let i = 1; i < 101; i++){
+	let mod_3 = i % 3;
+	let mod_5 = i % 5;
+	
+	// shitty but whatever
+	if (mod_3 == 0 && mod_5 == 0){
+		console.log("FizzBuzz");
+	} else if(mod_3 == 0){
+		console.log("Fizz");
+	} else if(mod_5 == 0){
+		console.log("Buzz");
+	} else {
+		console.log(i);
+	}
+}
+
+// Chessboard
+let gridSize = 8;
+
+for(let i = 0; i < gridSize + 1; i++){
+	let lineStr = "";
+	let alternate = i % 2;
+
+	// also shitty but whatever
+	
+	for(let j = 0; j < gridSize + 1; j++){
+		let mark = (j + alternate) % 2;
+
+		if(mark == 0){
+			lineStr += "#";
+		} else {
+			lineStr += " ";
+		}
+	}
+	console.log(lineStr);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
